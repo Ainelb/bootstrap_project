@@ -1,0 +1,265 @@
+@import url('https://fonts.googleapis.com/css2?family=Montez&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 1100px;
+}
+
+body {
+    background: url('./images/bg.png') center no-repeat;
+    background-size: 100% 100%;
+}
+
+.navbar {
+    background: transparent;
+}
+
+.nav-link {
+    color: rgba(255, 216, 158, 1);
+    font-size: 20px;
+    font-family: "Montserrat";
+    font-weight: 500;
+}
+
+.navbar-toggler {
+    background-color: rgba(255, 216, 158, 1);
+}
+
+#navbarNav {
+    margin-right: 250px;
+    margin-top: 50px;
+}
+
+.navbar-brand  img {
+    margin-left: 150px;
+    margin-top: 50px;
+}
+
+.main_container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 50px;
+}
+
+.line {
+    width: 207px;
+    height: 0px;
+    border: 1px solid rgba(255, 216, 158, 1);
+}
+
+.main_content {
+    width: 696px;
+    height: 587px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 150px;
+    margin-top: 150px;
+    gap: 60px;
+}
+
+.main_content h2 {
+    color: rgba(255, 255, 255, 1);
+    font-family: "Montserrat";
+    font-size: 90px;
+    font-family: 500;
+}
+
+.main_content p {
+    color: rgba(255, 255, 255, 1);
+    font-family: "Montserrat";
+    font-size: 20px;
+    font-weight: 300;
+    width: 505px;
+}
+
+.btn {
+  --bs-btn-font-weight: 400;
+  --bs-btn-font-family: "Montez";
+  --bs-btn-font-size: 35px;
+  --bs-btn-border-radius: 60px;
+  --bs-btn-color: rgba(255, 255, 255, 1);
+  --bs-btn-border-color: var(--bd-violet-bg);
+  --bs-btn-active-bg: #532742;
+  height: 83px;
+  width: 304px;
+  margin-top: 60px;
+  background: linear-gradient(180deg, #C73B0A 2.6%, #532742 100%);
+}
+
+.btn:hover {
+    background: #C73B0A;
+}
+
+.wave-btn {
+    animation: colorWave 3s ease-in-out infinite;
+}
+
+@keyframes colorWave {
+    0% {
+        background-color: rgba(199, 59, 10, 1);
+    }
+    50% {
+        background-color: rgba(83, 39, 66, 1);
+    }
+    100% {
+        background-color: rgba(199, 59, 10, 1);
+    }
+}
+
+
+.learn-more {
+    position: relative;
+    left: 60px;
+}
+
+.stars {
+    position: relative;
+    left: 100px;
+    top: 50px;
+}
+
+.main_image {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 800px;
+}
+
+.main_img {
+    width: 760px;
+    height: 650px;
+}
+
+.stars_two {
+    position: relative;
+    bottom: 290px;
+    right: 165px;
+}
+
+
+
+@media (min-width: 1000px) {
+    .navbar-brand  img {
+        margin-left: 150px;
+        margin-top: 50px;
+    }
+
+}
+
+
+@media (max-width: 576px) {
+
+
+    html, body {
+        min-height: auto;
+        overflow-x: hidden;
+    }
+
+    body {
+        background-size: 200% 100%;
+        background-image: url(./images/bg_mobile.jpg)
+    }
+
+    .navbar {
+        padding: 10px 20px;
+    }
+
+    .navbar-brand img {
+        width: 309px;
+        height: 65px;
+        margin-left: 0;
+        margin-top: 0;
+    }
+
+    .navbar-toggler {
+        background-color: rgba(255, 216, 158, 1);
+        padding: 4px 6px;
+        margin-right: 5px;
+        margin-top: 5px;
+    }
+
+    #navbarNav {
+        margin-right: 0;
+        margin-top: 10px;
+    }
+
+    .nav-link {
+        font-size: 18px;
+        text-align: center;
+    }
+
+
+    .main_container {
+        flex-direction: column-reverse;
+        margin-top: 50px;
+        gap: 0px;
+    }
+
+    .main_image {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .main_img {
+        width: 85%;
+        height: auto;
+    }
+
+    .main_content {
+        width: 300px;
+        margin: 0;
+        padding: 0 25px;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .line {
+        width: 132px;
+        margin: 0 auto;
+    }
+
+    .main_content h2 {
+        font-size: 32px;
+        line-height: 1.2;
+    }
+
+    .main_content p {
+        font-size: 15px;
+        width: 100%;
+        padding: 0 10px;
+        line-height: 1.5;
+    }
+
+    .mobile_p {
+        display: flex;
+    }
+
+    .main_button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+        margin-top: 10px;
+    }
+
+    .btn {
+        width: 240px;
+        height: 65px;
+        font-size: 26px;
+        margin-top: 0;
+    }
+
+    .learn-more {
+        left: 20px;
+    }
+
+    .stars, .stars_two { 
+        display: none;
+
+    }
+}
